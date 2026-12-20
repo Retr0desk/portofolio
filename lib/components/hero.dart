@@ -46,7 +46,7 @@ class EditorialHero extends StatelessWidget {
                 const SizedBox(width: AppSpacing.sm),
                 Flexible(
                   child: Text(
-                    'Chief Technology Officer · PT. Andara Rejo Makmur',
+                    'AI Engineer · Pengembang Sistem Aman',
                     style: AppTypography.metaLabel(color: AppColors.champagne),
                   ),
                 ),

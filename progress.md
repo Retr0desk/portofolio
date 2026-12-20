@@ -36,3 +36,8 @@
 - **Status:** Selesai
 - **File terkait:** `lib/components/skills.dart`, `lib/components/hero.dart`, `lib/components/about.dart`
 - **Ringkasan:** Menambahkan keahlian `JavaScript`, `Node.js`, `React`, `Next.js`, `Supabase` serta memperbarui peran saat ini sebagai Chief Technology Officer di PT. Andara Rejo Makmur (sejak November) dan basis di Yogyakarta, Indonesia.
+
+## 2026-12-20 — Hapus Keterangan Peran CTO
+- **Status:** Selesai
+- **File terkait:** `lib/components/hero.dart`, `lib/components/about.dart`
+- **Ringkasan:** Menghapus keterangan CTO di PT. Andara Rejo Makmur dan mengembalikan subjudul hero menjadi `AI Engineer · Pengembang Sistem Aman`.
