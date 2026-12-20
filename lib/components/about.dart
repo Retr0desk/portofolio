@@ -42,6 +42,11 @@ class AboutSection extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               _MetaItem(
+                label: 'Peran Saat Ini',
+                value:
+                    'Chief Technology Officer — PT. Andara Rejo Makmur (sejak November)',
+              ),
+              _MetaItem(
                 label: 'Fokus Utama',
                 value: 'Deep Learning, Computer Vision, Arsitektur Full-Stack & Sistem Aman',
               ),
